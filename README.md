@@ -15,6 +15,7 @@ Property testing is a powerful technique to help you ensure your code behaves co
   - [Numbers](#numbers)
   - [More Tests](#more-tests)
 - [Popular Property Testing Libraries](#popular-property-testing-libraries)
+  - [Agent Skills](#agent-skills)
 
 ## Contributing
 
@@ -91,3 +92,7 @@ Here are some popular property testing libraries that can help you get started i
 - **[Hegel](https://github.com/hegeldev/hegel)** - Rust, Python, Go, Java, TypeScript, OCaml, C++, C# (multi-language property testing)
 
 Feel free to contribute any other libraries you use for property testing!
+
+### Agent Skills
+
+- **[hegel-skill](https://github.com/hegeldev/hegel-skill)** - An agent skill that teaches coding agents how to write property-based tests with Hegel.
